@@ -14,4 +14,4 @@ title: People
 
 **Shara Merrill**, PhD student, University of Lethbridge.
 
-**Davide Pafumi**, PhD student, University of Lethbridge.
+**Davide Pafumi**, PhD, University of Lethbridge.
