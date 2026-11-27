@@ -1,0 +1,27 @@
+{%- comment -%}
+  Logo slot. The final logo (due early December 2026) comes from the same
+  designer as the HIL and Humanities Data Inquiry marks. Drop it in as
+  assets/img/logo.png (150×150, like the HDI bird) and change the src below.
+{%- endcomment -%}
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="{{ '/' | relative_url }}">
+      <img class="nav__logo" src="{{ '/assets/img/logo.svg' | relative_url }}" alt="" width="56" height="56">
+      <span class="nav__site-name">#safespaces?</span>
+    </a>
+
+    <button class="nav__toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+            onclick="var l=document.querySelector('.nav__links');l.classList.toggle('open');this.setAttribute('aria-expanded',l.classList.contains('open'));">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav__links" aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="is-current"{% endif %}>Home</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url contains '/about' %} class="is-current"{% endif %}>About</a>
+      <a href="{{ '/people/' | relative_url }}"{% if page.url contains '/people' %} class="is-current"{% endif %}>People</a>
+      <a href="{{ '/outputs/' | relative_url }}"{% if page.url contains '/outputs' %} class="is-current"{% endif %}>Outputs</a>
+      <a href="{{ '/news/' | relative_url }}"{% if page.url contains '/news' %} class="is-current"{% endif %}>News</a>
+      <a href="{{ '/contact/' | relative_url }}"{% if page.url contains '/contact' %} class="is-current"{% endif %}>Contact</a>
+    </nav>
+  </div>
+</header>

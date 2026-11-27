@@ -1,0 +1,38 @@
+title: "#safespaces?"
+long_title: "#safespaces? Speaker-Centred Rights, Discursive Power, and the Changing Stakes in Debates about Academic Freedom"
+description: >-
+  A SSHRC-funded research project at the University of Lethbridge Humanities
+  Innovation Lab on why academic freedom has become so contested, and what
+  changed in how we understand speech and power.
+
+url: "https://safespaces.humanitiesinnovationlab.ca"
+baseurl: ""
+
+lab:
+  name: "Humanities Innovation Lab"
+  url: "https://humanitiesinnovationlab.ca"
+
+contact_email: daniel.odonnell@uleth.ca
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+permalink: /news/:year/:month/:title/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/

@@ -1,0 +1,51 @@
+---
+layout: default
+title: Home
+---
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">A research project of the Humanities Innovation Lab · University of Lethbridge</p>
+    <h1 class="hero__title">#safespaces?</h1>
+    <p class="hero__sub">Speaker-Centred Rights, Discursive Power, and the Changing Stakes in Debates about Academic Freedom</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap prose">
+    <p class="lede">Our rules on academic freedom took their current shape in the late 1960s and early 1970s. They protect the speaker. Since then, a different idea of speech has become common sense: that speech is situated, and that it acts on the people who hear it.</p>
+    <p>This project asks what that shift means for academic freedom. Debates from the 1970s to the 1990s turned on what a speaker said, and were usually settled in the speaker’s favour. Debates since about 2000 turn on whom the speech affects, and how far their interests should count. The argument of the project is that people on every side of these debates now share the newer idea of speech, even when they disagree about who is harmed. The cases are not harder than they used to be. Our shared understanding of them has changed.</p>
+    <p><a class="btn" href="{{ '/about/' | relative_url }}">About the project</a></p>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <h2>What the project will produce</h2>
+    <ul class="cards">
+      <li class="card">
+        <h3>A primer</h3>
+        <p>A short, non-partisan introduction to academic freedom for academics, administrators, journalists, policy-makers, and the public: where it came from, what it protects, and what it does not.</p>
+      </li>
+      <li class="card">
+        <h3>A monograph</h3>
+        <p>A longer study of the proper role and limits of academic freedom on the contemporary campus, read against the history of speaker-centred policy.</p>
+      </li>
+      <li class="card">
+        <h3>Public interventions</h3>
+        <p>Op-eds, talks, workshops, and policy presentations, including work with faculty associations and labour organisations.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+{%- assign latest = site.posts | first -%}
+{%- if latest %}
+<section class="section">
+  <div class="wrap prose">
+    <h2>Latest news</h2>
+    <p><a href="{{ latest.url | relative_url }}">{{ latest.title }}</a> · {{ latest.date | date: "%-d %B %Y" }}</p>
+  </div>
+</section>
+{%- endif %}
+
+{%- include funding.html -%}
